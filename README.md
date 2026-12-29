@@ -1,2 +1,20 @@
-# AbhiFinTech_solutions
-**Modern Responsive Web Application**  A modern and responsive frontend web application built using React.js, TypeScript, Vite, and Tailwind CSS. The project focuses on attractive UI design, reusable components, interactive functionality, optimized performance, and cross-device compatibility. Developed using modern frontend development practices
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/36b75954-4432-4337-bccd-1c728c30d742
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
